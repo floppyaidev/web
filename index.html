@@ -38,8 +38,18 @@
 
     header {
       text-align: center;
-      padding: 4rem 0 3rem;
+      padding: 3.5rem 0 3rem;
       border-bottom: 1px solid var(--border);
+    }
+
+    .hero-banner {
+      width: 100%;
+      max-height: 280px;
+      object-fit: cover;
+      border-radius: 16px;
+      border: 1px solid var(--border);
+      margin-bottom: 2rem;
+      box-shadow: 0 12px 30px rgba(0, 0, 0, 0.35);
     }
 
     .badge {
@@ -97,7 +107,7 @@
 
     .grid {
       display: grid;
-      grid-template-columns: repeat(auto-fill, minmax(290px, 1fr));
+      grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
       gap: 1.25rem;
     }
 
@@ -118,18 +128,48 @@
       transform: translateY(-3px);
     }
 
+    .card-header {
+      display: flex;
+      align-items: center;
+      gap: 0.9rem;
+      margin-bottom: 0.9rem;
+    }
+
+    .app-icon-wrap {
+      width: 54px;
+      height: 54px;
+      border-radius: 13px;
+      background: linear-gradient(135deg, #243042, #151c27);
+      border: 1px solid var(--border);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 800;
+      font-size: 1.1rem;
+      color: var(--accent);
+      flex-shrink: 0;
+      overflow: hidden;
+    }
+
+    .app-icon-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
     .card-tag {
-      font-size: 0.75rem;
+      font-size: 0.72rem;
       font-weight: 600;
       color: var(--accent);
-      margin-bottom: 0.4rem;
+      margin-bottom: 0.15rem;
       text-transform: uppercase;
       letter-spacing: 0.04em;
     }
 
     .card h2 {
-      font-size: 1.25rem;
-      margin-bottom: 0.5rem;
+      font-size: 1.2rem;
+      line-height: 1.25;
     }
 
     .card p {
@@ -162,6 +202,9 @@
 <body>
   <div class="container">
     <header>
+      <!-- Valfritt: lägg upp din bannerbild som "cover.jpg" i samma mapp så visas den här -->
+      <img class="hero-banner" src="cover.jpg" alt="FloppyAI – Smart Apps & Games for Android" onerror="this.style.display='none'" />
+      
       <span class="badge">Utveckling av ett enklare och roligare liv</span>
       <h1>FloppyAI</h1>
       <p>Smarta verktyg, tydliga widgets och underhållande spel för Android – byggda med fokus på funktion och enkelhet.</p>
@@ -174,8 +217,15 @@
 
         <article class="card">
           <div>
-            <div class="card-tag">Verktyg</div>
-            <h2>Handyman</h2>
+            <div class="card-header">
+              <div class="app-icon-wrap">
+                <img src="images/handyman.png" alt="Handyman ikon" onerror="this.remove()" />HM
+              </div>
+              <div>
+                <div class="card-tag">Verktyg</div>
+                <h2>Handyman</h2>
+              </div>
+            </div>
             <p>En komplett verktygslåda direkt i fickan med smarta mätverktyg och sensorfunktioner för vardagsfix och projekt.</p>
           </div>
           <a href="https://play.google.com/store/apps/details?id=com.elec.handyman" target="_blank" rel="noopener">Öppna i Google Play →</a>
@@ -183,8 +233,15 @@
 
         <article class="card">
           <div>
-            <div class="card-tag">Kalender & Astronomi</div>
-            <h2>OmniCalendar</h2>
+            <div class="card-header">
+              <div class="app-icon-wrap">
+                <img src="images/omnicalendar.png" alt="OmniCalendar ikon" onerror="this.remove()" />OC
+              </div>
+              <div>
+                <div class="card-tag">Kalender & Astronomi</div>
+                <h2>OmniCalendar</h2>
+              </div>
+            </div>
             <p>Flerspråkig kalender med månfaser, astronomidata och tydlig överblick över året.</p>
           </div>
           <a href="https://play.google.com/store/apps/details?id=com.omnicalender" target="_blank" rel="noopener">Öppna i Google Play →</a>
@@ -192,8 +249,15 @@
 
         <article class="card">
           <div>
-            <div class="card-tag">Energi & Elmarknad</div>
-            <h2>Flaskhals.nu</h2>
+            <div class="card-header">
+              <div class="app-icon-wrap">
+                <img src="images/flaskhals.png" alt="Flaskhals.nu ikon" onerror="this.remove()" />FH
+              </div>
+              <div>
+                <div class="card-tag">Energi & Elmarknad</div>
+                <h2>Flaskhals.nu</h2>
+              </div>
+            </div>
             <p>Följ kärnkraft, elproduktion och aktuella spotpriser i SE1–SE4 direkt på hemskärmen.</p>
           </div>
           <a href="https://play.google.com/store/apps/details?id=nu.flaskhals.widget" target="_blank" rel="noopener">Öppna i Google Play →</a>
@@ -201,8 +265,15 @@
 
         <article class="card">
           <div>
-            <div class="card-tag">Arbetsliv</div>
-            <h2>Sifferstickan</h2>
+            <div class="card-header">
+              <div class="app-icon-wrap">
+                <img src="images/sifferstickan.png" alt="Sifferstickan ikon" onerror="this.remove()" />SS
+              </div>
+              <div>
+                <div class="card-tag">Arbetsliv</div>
+                <h2>Sifferstickan</h2>
+              </div>
+            </div>
             <p>Snabbt och smidigt uppslagsverk kring kollektivavtal, villkor och fackliga nyckeltal.</p>
           </div>
           <a href="https://play.google.com/store/apps/details?id=appinventor.ai_leine_johansson.Sifferstickan" target="_blank" rel="noopener">Öppna i Google Play →</a>
@@ -210,8 +281,15 @@
 
         <article class="card">
           <div>
-            <div class="card-tag">Väder & Widgets</div>
-            <h2>FlexWeather</h2>
+            <div class="card-header">
+              <div class="app-icon-wrap">
+                <img src="images/flexweather.png" alt="FlexWeather ikon" onerror="this.remove()" />FW
+              </div>
+              <div>
+                <div class="card-tag">Väder & Widgets</div>
+                <h2>FlexWeather</h2>
+              </div>
+            </div>
             <p>Anpassningsbara väderwidgets med detaljerad prognos, vind och temperatur precis som du vill ha det.</p>
           </div>
           <a href="https://play.google.com/store/apps/details?id=com.flexweather.floppyai" target="_blank" rel="noopener">Öppna i Google Play →</a>
@@ -219,8 +297,15 @@
 
         <article class="card">
           <div>
-            <div class="card-tag">Klocka & Sömn</div>
-            <h2>FlipFlopClock</h2>
+            <div class="card-header">
+              <div class="app-icon-wrap">
+                <img src="images/flipflopclock.png" alt="FlipFlopClock ikon" onerror="this.remove()" />FF
+              </div>
+              <div>
+                <div class="card-tag">Klocka & Sömn</div>
+                <h2>FlipFlopClock</h2>
+              </div>
+            </div>
             <p>Stilren nattklocka för nattduksbordet med väderinfo, norrskensprognos och rogivande sömnljud.</p>
           </div>
           <a href="https://play.google.com/store/apps/details?id=com.floppyai.flipflopclock" target="_blank" rel="noopener">Öppna i Google Play →</a>
@@ -228,8 +313,15 @@
 
         <article class="card">
           <div>
-            <div class="card-tag">Spel · Racing</div>
-            <h2>GritX – Dirt Track Mayhem</h2>
+            <div class="card-header">
+              <div class="app-icon-wrap">
+                <img src="images/gritx.png" alt="GritX ikon" onerror="this.remove()" />GX
+              </div>
+              <div>
+                <div class="card-tag">Spel · Racing</div>
+                <h2>GritX – Dirt Track Mayhem</h2>
+              </div>
+            </div>
             <p>Actionfylld offroad-racing med buggies och fyrhjulingar på utmanande grusbanor.</p>
           </div>
           <a href="https://play.google.com/store/apps/details?id=com.gritx" target="_blank" rel="noopener">Öppna i Google Play →</a>
@@ -237,8 +329,15 @@
 
         <article class="card">
           <div>
-            <div class="card-tag">Underhållning</div>
-            <h2>PocketFlame</h2>
+            <div class="card-header">
+              <div class="app-icon-wrap">
+                <img src="images/pocketflame.png" alt="PocketFlame ikon" onerror="this.remove()" />PF
+              </div>
+              <div>
+                <div class="card-tag">Underhållning</div>
+                <h2>PocketFlame</h2>
+              </div>
+            </div>
             <p>Interaktiv tändarsimulator – öppna locket, tänd lågan och designa din egen personliga tändare. Kanske beställa din egna.</p>
           </div>
           <a href="https://play.google.com/store/apps/details?id=com.pocketflame" target="_blank" rel="noopener">Öppna i Google Play →</a>
